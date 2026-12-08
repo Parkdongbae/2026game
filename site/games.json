@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:40:15.858Z",
+  "updatedAt": "2026-12-08T01:42:53.789Z",
   "games": [
     {
       "id": "2105",
@@ -506,19 +506,6 @@
       "updatedAt": "2026-11-24T11:32:56.572Z"
     },
     {
-      "id": "3312",
-      "studentNo": "3312",
-      "name": "전다온",
-      "title": "동신중학교 영단어 마스터 (Dongshin Vocab Master)",
-      "file": "3312.html",
-      "driveId": "1QcJGkMg5nbfjMfLTxUJl9wcuxzsbgdTY",
-      "sourceName": "code_artifact - 3312전다온.html",
-      "hash": "e07e098a45959c63",
-      "size": 78620,
-      "addedAt": "2026-12-08T01:40:15.858Z",
-      "updatedAt": "2026-12-08T01:40:15.858Z"
-    },
-    {
       "id": "3313",
       "studentNo": "3313",
       "name": "정세영",
@@ -558,6 +545,19 @@
       "updatedAt": "2026-11-24T05:13:29.653Z"
     }
   ],
-  "hidden": [],
+  "hidden": [
+    {
+      "id": "3312",
+      "studentNo": "3312",
+      "name": "전다온",
+      "title": "동신중학교 영단어 마스터 (Dongshin Vocab Master)",
+      "driveId": "1QcJGkMg5nbfjMfLTxUJl9wcuxzsbgdTY",
+      "sourceName": "code_artifact - 3312전다온.html",
+      "hash": "e07e098a45959c63",
+      "size": 78620,
+      "addedAt": "2026-12-08T01:40:15.858Z",
+      "updatedAt": "2026-12-08T01:40:15.858Z"
+    }
+  ],
   "rejected": []
 }

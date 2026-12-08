@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T06:48:14.690Z",
+  "updatedAt": "2026-12-08T01:42:53.789Z",
   "skipped": [
     {
       "sourceName": "3d - 3207심윤호.html",
@@ -7,6 +7,11 @@
       "reason": "새 버전으로 교체됨 (옛 파일)",
       "studentNo": "3207",
       "name": "심윤호"
+    },
+    {
+      "sourceName": "code_artifact - 3312전다온.html",
+      "driveId": "1QcJGkMg5nbfjMfLTxUJl9wcuxzsbgdTY",
+      "reason": "교사가 숨김"
     },
     {
       "sourceName": "fc_27_web_edition - 3116서민영.html",
