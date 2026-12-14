@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:42:53.789Z",
+  "updatedAt": "2026-12-14T09:49:48.617Z",
   "games": [
     {
       "id": "2105",
@@ -224,6 +224,19 @@
       "size": 100905,
       "addedAt": "2026-11-25T03:12:05.307Z",
       "updatedAt": "2026-11-25T03:12:05.307Z"
+    },
+    {
+      "id": "3204-2",
+      "studentNo": "3204",
+      "name": "배현준",
+      "title": "북큐레이터 AI - 독자 리뷰 기반 맞춤 책 추천",
+      "file": "3204-2.html",
+      "driveId": "1kgzj_SiYQO3gHHtIn_VPmqQTqLHTJgUr",
+      "sourceName": "ai - 3204배현준.html",
+      "hash": "2701e8aecd245b25",
+      "size": 42683,
+      "addedAt": "2026-12-14T09:49:48.617Z",
+      "updatedAt": "2026-12-14T09:49:48.617Z"
     },
     {
       "id": "3206",
